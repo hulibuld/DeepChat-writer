@@ -9,18 +9,18 @@ Android 版的 iOS 对应实现：SwiftUI 写的原生客户端，不依赖任�
 
 ## 一、直接装（不编译）
 
-两个包内容完全相同，区别只在签名方式：
+两个包现在字节完全一致（同一份产物，未签名）。TrollStore 装的时候会自己签名并补平台权限；要自签就走 SideStore / AltStore / Sideloadly / 爱思。
 
 | 包 | 给谁用 | 怎么装 |
 |---|---|---|
-| `DeepChat-1.5.5-trollstore.ipa` | iOS 14.0b2 – 16.6.1、16.7 RC、17.0 | 已带 `platform-application`，TrollStore 直接吃 |
+| `DeepChat-1.5.5-trollstore.ipa` | iOS 14.0b2 – 16.6.1、16.7 RC、17.0 | 丢给 TrollStore 装，签名由 TrollStore 在安装时补上 |
 | `DeepChat-1.5.5-unsigned.ipa` | iOS 17.0.1 及以上 | 用 SideStore / AltStore / Sideloadly / 爱思自助签名 |
 
 下载地址在官网页面（`#ios` 区块），校验值：
 
 ```
-trollstore  1,513,118 字节  39b934776aa73267065aed2ef2baae6f1aa434a95ff99731ae88460d87143d0b
-unsigned    1,467,984 字节  e6483d257e951056f1d16d26b681c8958e36d46cc38c161c036ecaf46bb78fb6
+trollstore  2,325,394 字节  f2c78ef0bf5c57beedcefeafff4b521a659bc439e29613470b601bb4c1c19528
+unsigned    2,325,394 字节  f2c78ef0bf5c57beedcefeafff4b521a659bc439e29613470b601bb4c1c19528
 ```
 
 ## 二、自己出包
@@ -94,7 +94,7 @@ Xcode 版本：26.3 是最后一个支持 macOS 15 Sequoia 的版本，装 26.4 
 
 1. 首次打开按引导页走完，填自己的 Base URL 与 API Key 就能开始用。
 
-> **iOS 1.3.0 还是旧的分发模型**：它要求先过兑换码页才进主界面，没有 Android 1.4.1 那套「免费版直接可用 + 1 天试用」的分层。两个平台的差异以本文与 [RELEASE.md](RELEASE.md) 为准，等 iOS 下一版对齐。
+> **分发模型和 Android 一致**：装完就能用，对话与写作免费；角色卡、世界书、酒馆、长期记忆、技能库要一枚兑换码。点「试用 1 天」才开始计时，装完不点不算。
 
 2. 已有凭证的在「兑换码」页把整串 `YC2.…` 粘贴进去 → 点「验证 / 兑换」，页面显示**本机设备号**。零售码按「未绑定设备」签发，第一次激活绑这台机器；换手机或重装后设备号会变，需要按新设备号换签。
 3. 进主界面先去「设置」：Base URL 填 `https://api.deepseek.com`（或任意 OpenAI 兼容地址）、模型填 `deepseek-chat`、API Key 粘贴自己的 Key（进 Keychain，界面只显示首尾各四位）、点「测试连通性」。
@@ -153,3 +153,4 @@ Xcode 版本：26.3 是最后一个支持 macOS 15 Sequoia 的版本，装 26.4 
 - 后台刷新没做，SideStore 续签要靠它自己跑起来。
 - 小组件、分享扩展未做。
 - 只有 App 图标，没有启动图（`UILaunchScreen` 用系统默认）。
+- **Android 1.5.6 起新增的四项 iOS 还没有**：Markdown 表格、Mermaid 图、本机备份增量、消息版本切换。iOS 正文走系统 Markdown 渲染，没有按块渲染的层次，要做得先换渲染架构。
