@@ -4,12 +4,12 @@
 
 对话、四种模式、写作五动作、会话库、导入导出、朗读、用量统计免费，不限次数、不限期限。角色卡、世界书、酒馆模式、长期记忆、技能库赞助 1 元开放。装完不付钱也能一直用。
 
-| 平台 | 技术栈 | 包 |
-| --- | --- | --- |
-| Android | Kotlin + Jetpack Compose | `DeepChat-Writer-1.5.7.apk` |
-| iOS | Swift + SwiftUI，无第三方依赖 | `DeepChat-1.5.5-unsigned.ipa` / `-trollstore.ipa` |
+| 平台 | 技术栈 | 当前版本 | 包 |
+| --- | --- | --- | --- |
+| Android | Kotlin + Jetpack Compose | **1.5.7**（versionCode 41） | `DeepChat-Writer-1.5.7.apk` |
+| iOS | Swift + SwiftUI，无第三方依赖 | **1.5.5**（Build 9） | `DeepChat-1.5.5-unsigned.ipa` / `-trollstore.ipa` |
 
-Android 包名 `com.DeepChat.hulibuld`，versionCode 33，最低 Android 8.0（API 26），目标 API 34。iOS Bundle ID `com.deepchat.hulibuld`，Build 4，最低 iOS 16。
+Android 包名 `com.DeepChat.hulibuld`，versionCode 41，最低 Android 8.0（API 26），目标 API 34。iOS Bundle ID `com.deepchat.hulibuld`，Build 9，最低 iOS 16。
 
 ## 角色卡与世界书
 
@@ -120,6 +120,24 @@ Android 包名 `com.DeepChat.hulibuld`，versionCode 33，最低 Android 8.0（A
 
 会话、记忆、角色卡、备份全部存放在应用私有目录，不上传任何服务器。除用户自行配置的模型接口外无其它出网行为。
 
+## 下载与校验
+
+最新版在 Releases 与下载站，两处是同一份文件：
+
+- <https://github.com/hulibuld/DeepChat-writer/releases/latest>
+- <https://deepchat-writer.pages.dev/>
+
+Android 当前包 `DeepChat-Writer-1.5.7.apk`，7,614,370 字节，SHA-256：
+
+```
+acd6b3485f655f5b7ba75bf57d5214afc5b7313f72e8c5a715c0238010c40dbc
+```
+
+```bash
+shasum -a 256 DeepChat-Writer-1.5.7.apk
+```
+
+对不上就是文件被动过或来源不是官方地址，别装。iOS 两个包的校验值见 [README-iOS.md](README-iOS.md)。
 ## 安装
 
 1. 取最新的 `DeepChat-Writer-1.5.7.apk`。
@@ -159,6 +177,16 @@ cd ios
 
 本项目是第三方客户端，聊天走你自己的 API Key，不经过中转服务器。对话与写作功能免费提供；角色卡、世界书、酒馆模式、长期记忆、技能库由作者自行开发，需赞助 1 元开放，性质是对开发工作的自愿支持。完整条款见 [DISCLAIMER.md](DISCLAIMER.md)。
 
+## 版本记录
+
+只列现在还在分发的两代；更早的在 [Releases](https://github.com/hulibuld/DeepChat-writer/releases) 里逐条留着。
+
+| 版本 | 日期 | 主要变化 |
+| --- | --- | --- |
+| **1.5.7**（当前 Android） | 2026-12-01 | 消息版本真正接进上下文：同一组只把选中的那一版发给模型；重新生成不再让新版本看到自己的旧版本；本轮消耗估算、记忆抽取、手动压缩与生成同口径 |
+| 1.5.6 | 2026-12-01 | 本机备份增量与写完回读校验；Markdown 表格（可复制、可存 CSV）；Mermaid 图离线渲染；消息版本左右切换 |
+| 1.5.5 | 2026-11-28 | 按官方 4.7.2 对齐：语音流体光斑、按住说话 280ms 与浮层几何、问候语与搜索框字号、长按菜单补朗读与本轮消耗 |
+| **1.5.5**（当前 iOS） | 2026-11-28 | 界面细节与 Android 对齐；表格、Mermaid、消息版本、增量备份尚未实现，差异见 [README-iOS.md](README-iOS.md) |
 ## 仓库说明
 
 本仓库用于公开项目介绍、版本记录、使用文档与可公开的源码与构建说明。签名私钥、兑换码表、云端密钥、服务端配置、实测记录不上传，边界见 [PUBLISH-CHECKLIST.md](PUBLISH-CHECKLIST.md)。
