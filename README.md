@@ -138,6 +138,7 @@ shasum -a 256 DeepChat-Writer-1.5.7.apk
 ```
 
 对不上就是文件被动过或来源不是官方地址，别装。iOS 两个包的校验值见 [README-iOS.md](README-iOS.md)。
+
 ## 安装
 
 1. 取最新的 `DeepChat-Writer-1.5.7.apk`。
