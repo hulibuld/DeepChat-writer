@@ -6,8 +6,8 @@
 
 | 平台 | 技术栈 | 包 |
 | --- | --- | --- |
-| Android | Kotlin + Jetpack Compose | `DeepChat-Writer-1.4.1.apk` |
-| iOS | Swift + SwiftUI，无第三方依赖 | `DeepChat-1.3.0-unsigned.ipa` / `-trollstore.ipa` |
+| Android | Kotlin + Jetpack Compose | `DeepChat-Writer-1.5.7.apk` |
+| iOS | Swift + SwiftUI，无第三方依赖 | `DeepChat-1.5.5-unsigned.ipa` / `-trollstore.ipa` |
 
 Android 包名 `com.DeepChat.hulibuld`，versionCode 33，最低 Android 8.0（API 26），目标 API 34。iOS Bundle ID `com.deepchat.hulibuld`，Build 4，最低 iOS 16。
 
@@ -122,7 +122,7 @@ Android 包名 `com.DeepChat.hulibuld`，versionCode 33，最低 Android 8.0（A
 
 ## 安装
 
-1. 取最新的 `DeepChat-Writer-1.4.1.apk`。
+1. 取最新的 `DeepChat-Writer-1.5.7.apk`。
 2. 系统设置里允许「安装未知来源应用」，Android 8 及以上按应用授权一次即可。
 3. 首次启动按引导页完成初始化。
 4. 打开「设置 → 通道管理」，填入接口密钥或完成账号登录。
