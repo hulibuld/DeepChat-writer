@@ -13,8 +13,8 @@ Android 版的 iOS 对应实现：SwiftUI 写的原生客户端，不依赖任�
 
 | 包 | 给谁用 | 怎么装 |
 |---|---|---|
-| `DeepChat-1.3.0-trollstore.ipa` | iOS 14.0b2 – 16.6.1、16.7 RC、17.0 | 已带 `platform-application`，TrollStore 直接吃 |
-| `DeepChat-1.3.0-unsigned.ipa` | iOS 17.0.1 及以上 | 用 SideStore / AltStore / Sideloadly / 爱思自助签名 |
+| `DeepChat-1.5.5-trollstore.ipa` | iOS 14.0b2 – 16.6.1、16.7 RC、17.0 | 已带 `platform-application`，TrollStore 直接吃 |
+| `DeepChat-1.5.5-unsigned.ipa` | iOS 17.0.1 及以上 | 用 SideStore / AltStore / Sideloadly / 爱思自助签名 |
 
 下载地址在官网页面（`#ios` 区块），校验值：
 
